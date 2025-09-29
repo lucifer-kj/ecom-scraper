@@ -1,0 +1,23 @@
+{
+  "title": "Google Maps Business Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchUrl": {
+      "title": "Search URL",
+      "type": "string",
+      "description": "Full Google Maps search URL to scrape",
+      "default": "https://www.google.com/maps/search/Brisbane+books",
+      "editor": "textfield",
+      "prefill": "https://www.google.com/maps/search/Brisbane+books"
+    },
+    "headless": {
+      "title": "Headless Mode",
+      "type": "boolean",
+      "description": "Run Chrome in headless mode (recommended for production)",
+      "default": true,
+      "editor": "checkbox"
+    }
+  },
+  "required": ["searchUrl"]
+}
